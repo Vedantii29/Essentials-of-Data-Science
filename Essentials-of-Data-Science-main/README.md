@@ -26,14 +26,6 @@
 | Python Essentials 1 | Cisco Networking Academy | [View Certificate](./certificates/python_essentials_1.pdf) |
 | Python Essentials 2 | Cisco Networking Academy | [View Certificate](./certificates/python_essentials_2.pdf) |
 
----
-## 🎥 Video Explanations
-
-| Topic               | Description                                 | Link                                                         |
-| ------------------- | ------------------------------------------- | ------------------------------------------------------------ |
-| Nested If in Python | Explanation of nested if-else with examples | [Watch Video](https://drive.google.com/file/d/1l0hkhrL-SIGDf5ljN3gGlK9lXlBF8Zn5/view?usp=sharing) |
-
----
 
 ## 🐍 Practical 01 — Python Fundamentals
 
