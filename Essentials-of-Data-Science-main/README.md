@@ -23,8 +23,8 @@
 
 | Certificate         | Issuer                   | View                                                       |
 | ------------------- | ------------------------ | ---------------------------------------------------------- |
-| Python Essentials 1 | Cisco Networking Academy | [View Certificate](./certificates/python_essentials_1.pdf) |
-| Python Essentials 2 | Cisco Networking Academy | [View Certificate](./certificates/python_essentials_2.pdf) |
+| Python Essentials 1 | Cisco Networking Academy | [View Certificate](https://github.com/Vedantii29/Essentials-of-Data-Science/blob/main/Essentials-of-Data-Science-main/Python_Essentials_1_certificate_vedanti.pdf) |
+| Python Essentials 2 | Cisco Networking Academy | [View Certificate](https://github.com/Vedantii29/Essentials-of-Data-Science/blob/main/Essentials-of-Data-Science-main/Python_Essentials_2_certificate_vedanti.pdf) |
 
 
 ## 🐍 Practical 01 — Python Fundamentals
