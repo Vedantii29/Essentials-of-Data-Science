@@ -94,8 +94,8 @@ jupyter notebook
 
 # 📌 Submitted By
 
-* 👤 **Name:** Vedanti
-* 🎓 **Batch:** AL2 A22
+* 👤 **Name:** Vedanti Zope (202501110193)
+* 🎓 **Batch:** AL2 A24
 
 ---
 
